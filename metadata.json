@@ -1,0 +1,6 @@
+{
+  "name": "SMART AI ROUTER",
+  "description": "AI-powered All-India travel discovery, live routing, local food intelligence, and multilingual voice navigation across all 28 states and 8 union territories.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
